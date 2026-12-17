@@ -566,11 +566,11 @@ The framework is intended for educational and computational research purposes. I
 
 **Aditya Dhage**
 
-B.Sc. Data Science | Aspiring Data Scientist
+
 
 Research Interests: Machine Learning, Graph Intelligence, Quantitative Analytics, Artificial Intelligence and Computational Research.
 
-**Day 35 — Daily Data Science and DSA Challenge**
+
 
 ---
 
